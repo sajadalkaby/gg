@@ -52,8 +52,8 @@
 
         // redirect to http request
         // ضع هنا رابط موقعك (http) بدل YOUR-DOMAIN
-        var HOST_HTTP_URL = "http://YOUR-DOMAIN";
-        var goToHttps = localStorage.getItem("dontHTTPS") != "1";
+        var HOST_HTTP_URL = window.location.href.replace("https://", "http://");
+        var goToHttps = false;
         var isThisPS4 = navigator.userAgent.indexOf("PlayStation 4") !== -1;
         var isLocalServer = /^(127\.|192\.168\.|10\.|172\.(1[6-9]|2[0-9]|3[0-1])\.)/.test(window.location.hostname);
         var isCurrentHTTPS = window.location.protocol === 'https:';
@@ -465,7 +465,7 @@
                 <p>Version: 2.0 - سجاد الكعبي للإلكترونيات</p>
 <p>العنوان: نجف كوفة حي 17 تموز</p>
 <p>للتواصل: 07837063160</p>
-                <p>A feature rich exploit host to jailbreak your PS4 - قلعة الالعاب3</p>
+                <p>A feature rich exploit host to jailbreak your PS4.</p>
                 <p>Hosted on GitHub -سجاد الكعبي للإلكترونيات  </p>
             </div>
             <div id="PS4FWOK" class="mt-4">
@@ -484,11 +484,9 @@
                 </div>
             </div>
             <small id="payloaderFirmwareSemiSupported">
-                <i class="text-white/70">* Loading payloads through a Payload Loader server is supported. قلعة الالعاب</i>
+                <i class="text-white/70">* Loading payloads through a Payload Loader server is supported.</i>
             </small>
-            <h3 class="text-l font-bold mt-4 mb-2" id="creditsHeader">Credits - سجاد الكعبي للإلكترونيات 
-نجف كوفة حي 17تموز
-07837063160 - </h3>
+            <h3 class="text-l font-bold mt-4 mb-2" id="creditsHeader">Credits</h3>
             <div class="flex flex-wrap justify-around text-sm text-white/70 mb-2">
                 <p> سجاد الكعبي للإلكترونيات </p>
                 <p>abc</p>
@@ -678,7 +676,7 @@
             <h2 class="text-2xl font-bold mb-4">Customization Settings -سجاد الكعبي للإلكترونيات  </h2>
             <!-- Language chooser -->
             <div id="chooselang" class="mb-6">
-                <h3 class="text-lg font-semibold mb-2">Language - قلعة الالعاب</h3>
+                <h3 class="text-lg font-semibold mb-2">Language</h3>
                 <div class="radio-group space-y-2 flex flex-wrap">
                     <!-- Language options -->
                     <label class="flex items-center text-white/80">
